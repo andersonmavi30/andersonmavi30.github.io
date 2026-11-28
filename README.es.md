@@ -101,20 +101,6 @@ andersonmvnetworks.com
 
 Este proyecto está licenciado bajo la [MIT License](LICENSE).
 
-## 👨‍💻 Autor
-
-**Anderson Martinez Virviescas**
-
-Network Administrator | Firewall Administrator | Network Automation | NetDevOps | Linux | Infrastructure Automation
-
-GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
-
----
-
-> Diseño, protejo y automatizo infraestructura de TI.
-
----
-
 ## 🧭 Alcance actual del repositorio
 
 Portafolio bilingüe en GitHub Pages sobre redes, firewalls, Linux, cloud, balanceadores, NetDevOps e infraestructura de IA.
