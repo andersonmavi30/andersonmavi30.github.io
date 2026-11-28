@@ -112,3 +112,16 @@ GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
 ---
 
 > Diseño, protejo y automatizo infraestructura de TI.
+
+---
+
+## 🧭 Alcance actual del repositorio
+
+Portafolio bilingüe en GitHub Pages sobre redes, firewalls, Linux, cloud, balanceadores, NetDevOps e infraestructura de IA.
+
+Este README se mantiene alineado con la implementación y la estructura documental actual del repositorio. Las contribuciones, experimentos y mejoras deben conservar la reproducibilidad, la seguridad y una intención operativa clara.
+
+## ✍️ Autor
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
