@@ -112,3 +112,16 @@ GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
 ---
 
 > Designing, protecting and automating IT infrastructure.
+
+---
+
+## 🧭 Current repository scope
+
+Bilingual GitHub Pages portfolio for networking, firewalls, Linux, cloud, load balancers, NetDevOps and AI infrastructure.
+
+This README is kept aligned with the repository’s current implementation and documentation structure. Contributions, experiments and improvements should preserve reproducibility, security and clear operational intent.
+
+## ✍️ Author
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
